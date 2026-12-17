@@ -1,0 +1,151 @@
+/*style.css - feuille de style de mon portfolio */
+
+/* 1. la page entiere */
+body {
+    background-color: #ffffff;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    font-family: times new roman, serif;
+    color: #000000;
+    max-width: 800px;
+}
+/* 2. les titres */
+h1 {
+    color: #0003b9;
+    font-size: 36px;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+h2 {
+    background-color: #ffffff;
+    color: #0003b9;
+    margin-top: 30px;
+    margin-bottom: 10px solid #000000;
+}
+
+/* 3. les liens et les separateurs */
+a {
+    color: #4400ffb2;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #cccccc;
+}
+
+/* 4. Classes et identifiants */
+centre {
+    text-align: left;
+}
+
+#photo-profil {
+    display: balock;
+    margin: 0 auto;
+    border-radius: 50%;
+    border: 4px solid #0003b9;
+}
+
+.menu {
+    background-color: #f5f100;
+    padding: 10px;
+    border-radius: 5px;
+    text-align: left;
+}
+
+.menu a {
+    color: white;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+/* 5. Les tableaux */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    background-color: #ffffff;
+    margin-bottom: 20px;
+}
+
+caption {
+    font-weight: bold;
+    padding: 8px;
+}
+
+th, td {
+    border: 1px solid #000000;
+    padding: 8px 12px;
+    text-align: left;
+    color: #000000;
+}
+
+th {
+    background-color: #046424;
+    color: #000000;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #fffdfd;
+}
+
+/* 6. Les formulaires */
+form {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: times new roman, serif;
+    font-size: 16px;
+}
+
+input[type="checkbox"] {
+    width: auto; 
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid #0003b9;
+}
+
+button {
+    margin-top: 15px;
+    background-color: #0003b9;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #000080;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    background-color: #000000;
+    text-align: center;
+    color: #ffffff;
+    gap: 20px;
+    padding: 10px 0;
+    position: relative;
+}
